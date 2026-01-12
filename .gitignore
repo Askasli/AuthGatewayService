@@ -1,0 +1,66 @@
+# Временные файлы и папки сборки
+bin/
+obj/
+**/bin/
+**/obj/
+BlockChain-Microservice-EU/
+
+# Конфигурационные файлы IDE
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+.vs/
+RiderProjects/
+
+# Локальные файлы настроек и конфигураций
+appsettings.Development.json
+appsettings.Local.json
+
+# Секреты и ключи
+Keys/
+*.key
+*.pfx
+*.crt
+*.pem
+
+# Сборки и результаты работы
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.tmp
+
+# Файлы для Docker, если вы не хотите их игнорировать, уберите это:
+.dockerignore
+docker-compose.override.yml
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Конфигурация операционной системы
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Ноды и пакеты, если вы используете фронтенд
+node_modules/
+dist/
+.env
+
+# IDE настроек
+*.iml
+*.ipr
+*.iws
+
+# JetBrains Rider
+*.idea/
+.idea/*

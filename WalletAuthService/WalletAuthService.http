@@ -1,0 +1,31 @@
+@WalletAuthService_HostAddress = http://localhost:5041
+
+POST {{WalletAuthService_HostAddress}}/auth/challenge
+Content-Type: application/json
+
+{
+  "walletAddress": "YOUR_WALLET_ADDRESS"
+}
+
+###
+POST {{WalletAuthService_HostAddress}}/auth/login
+Content-Type: application/json
+
+{
+  "walletAddress": "YOUR_WALLET_ADDRESS",
+  "challengeId": "00000000-0000-0000-0000-000000000000",
+  "signatureBase64": "BASE64_SIGNATURE"
+}
+
+###
+POST {{WalletAuthService_HostAddress}}/auth/refresh
+Content-Type: application/json
+
+{
+  "walletAddress": "YOUR_WALLET_ADDRESS",
+  "refreshToken": "REFRESH_TOKEN"
+}
+
+###
+GET {{WalletAuthService_HostAddress}}/me
+Authorization: Bearer YOUR_ACCESS_TOKEN

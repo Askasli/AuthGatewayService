@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletAuthService", "WalletAuthService\WalletAuthService.csproj", "{528FA62B-E911-4873-8E8B-0C02A5CDA035}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletAuthService.Tests", "WalletAuthService.Tests\WalletAuthService.Tests.csproj", "{68B7DA15-8469-4D00-B7F4-8D6AA1E34B2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{528FA62B-E911-4873-8E8B-0C02A5CDA035}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{528FA62B-E911-4873-8E8B-0C02A5CDA035}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{528FA62B-E911-4873-8E8B-0C02A5CDA035}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{528FA62B-E911-4873-8E8B-0C02A5CDA035}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68B7DA15-8469-4D00-B7F4-8D6AA1E34B2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68B7DA15-8469-4D00-B7F4-8D6AA1E34B2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68B7DA15-8469-4D00-B7F4-8D6AA1E34B2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68B7DA15-8469-4D00-B7F4-8D6AA1E34B2B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
